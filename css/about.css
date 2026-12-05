@@ -1,5 +1,5 @@
 /* About page ---------------------------------------------------------------- */
-.page-head-photo {
+.page-header-photo {
   border-bottom: 0;
   background:
     linear-gradient(
@@ -11,8 +11,8 @@
     url("../img/campus-gate.jpg") center 40% / cover no-repeat;
 }
 
-.page-head-photo h1,
-.page-head-photo .lead {
+.page-header-photo h1,
+.page-header-photo .intro-text {
   color: var(--white);
 }
 
@@ -23,23 +23,23 @@
 
 .mission-text {
   max-width: 38rem;
-  margin-top: 1.25rem;
+  margin-top: 0.75rem;
   font-size: 1.375rem;
   line-height: 1.5;
   font-weight: 400;
 }
 
-.stack > * + * {
+.vision-values-stack > * + * {
   margin-top: 2.5rem;
   padding-top: 2rem;
   border-top: 1px solid var(--line);
 }
 
-.stack p {
+.vision-values-stack p {
   margin-top: 0.75rem;
 }
 
-.values {
+.core-values-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem 2rem;
@@ -47,24 +47,195 @@
   font-weight: 400;
 }
 
-.def-rows {
+.campus-guide-section {
+  position: relative;
+  overflow: hidden;
+  padding-block: 3rem 5rem;
+  background:
+    radial-gradient(ellipse at 88% 8%, rgba(176, 54, 75, 0.36), transparent 34rem),
+    linear-gradient(135deg, #281018, #55101e 58%, #6d1427);
+  color: var(--white);
+}
+
+.campus-guide-section::before {
+  position: absolute;
+  top: -9rem;
+  right: -5rem;
+  width: 30rem;
+  height: 30rem;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.campus-guide-section > .content-container {
+  position: relative;
+  z-index: 1;
+}
+
+.campus-guide-panel {
+  display: grid;
+  overflow: hidden;
+  grid-template-columns: minmax(0, 1.35fr) minmax(19rem, 0.85fr);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 3px solid var(--red);
+  border-radius: 0;
+  background: var(--white);
+  box-shadow: 0 1.75rem 4rem rgba(17, 7, 10, 0.32);
+  color: var(--ink);
+}
+
+.campus-map-figure {
+  min-width: 0;
+  margin: 0;
+  padding: 1.25rem;
+}
+
+.campus-map-toolbar {
+  display: flex;
+  min-height: 4rem;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  margin: -1.25rem -1.25rem 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.campus-map-identity {
+  display: grid;
+  gap: 0.125rem;
+  line-height: 1.3;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+}
+
+.campus-map-identity strong {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+.campus-map-identity > span {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.campus-map-window {
+  overflow: hidden;
+  border: 1px solid #e8e4e5;
+  border-radius: 0;
+  background: var(--white);
+  box-shadow: 0 0.25rem 0.75rem rgba(33, 29, 30, 0.08);
+}
+
+.campus-map-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  background: var(--white);
+}
+
+.campus-guide-highlights {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-left: 1px solid #eee8e9;
+  background: linear-gradient(160deg, #fff 0%, #fbf7f8 100%);
+}
+
+.campus-guide-highlights h3 {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.625rem;
+}
+
+.campus-highlights-intro {
+  margin-top: 0.625rem;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.campus-highlight-list {
+  margin-block: 1.25rem 1.5rem;
+}
+
+.campus-highlight-list li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.875rem;
+  padding-block: 1rem;
+  border-top: 1px solid #e9e3e4;
+}
+
+.campus-highlight-marker {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  background: var(--red);
+  color: var(--white);
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+
+.campus-highlight-list h4 {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-head);
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.campus-highlight-list p {
+  margin-top: 0.25rem;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.campus-guide-download {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-inline: 1rem;
+  text-align: left;
+}
+
+.campus-guide-file-type {
+  padding: 0.2rem 0.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 0.25rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+}
+
+.kist-expectations-list {
   margin-top: 1.5rem;
 }
 
-.def-rows > div {
+.kist-expectations-list > div {
   display: grid;
   gap: 0.25rem 3rem;
   padding: 1.25rem 0;
   border-top: 1px solid var(--line);
 }
 
-.def-rows dt {
+.kist-expectations-list dt {
   font-family: var(--font-head);
   font-size: 1.125rem;
   font-weight: 700;
 }
 
-.def-rows dd {
+.kist-expectations-list dd {
   margin: 0;
   color: var(--ink-soft);
 }
@@ -80,18 +251,18 @@
   margin-top: 1rem;
 }
 
-.kist-body .btn-row {
+.kist-body .button-row {
   margin-top: 1.75rem;
 }
 
-.photo-kist img {
+.kist-park-photo img {
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border: 1px solid rgba(33, 29, 30, 0.08);
   box-shadow: 0 1rem 2rem rgba(33, 29, 30, 0.18);
 }
 
-.subhead {
+.expectations-heading {
   margin-top: 3.5rem;
   font-size: 1.5rem;
 }
@@ -109,7 +280,29 @@
 }
 
 @media (max-width: 47.99rem) {
-  .page-head-photo {
+  .campus-guide-section {
+    padding-block: 2.5rem 3.5rem;
+  }
+
+  .campus-guide-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .campus-map-figure {
+    padding: 1rem;
+  }
+
+  .campus-map-toolbar {
+    margin: -1rem -1rem 1rem;
+    padding: 1rem;
+  }
+
+  .campus-guide-highlights {
+    border-top: 1px solid #eee8e9;
+    border-left: 0;
+  }
+
+  .page-header-photo {
     background:
       linear-gradient(rgba(85, 16, 30, 0.88), rgba(110, 18, 36, 0.8)),
       url("../img/campus-gate.jpg") center / cover no-repeat;
@@ -117,9 +310,9 @@
 }
 
 @supports (animation-timeline: view()) {
-  .def-rows > div,
+  .kist-expectations-list > div,
   .mission-text,
-  .stack > * {
+  .vision-values-stack > * {
     animation: reveal linear both;
     animation-timeline: view();
     animation-range: entry 0% entry 40%;
@@ -128,8 +321,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .mission-text,
-  .stack > * {
+  .vision-values-stack > * {
     animation: none;
     transition: none;
   }
+
 }

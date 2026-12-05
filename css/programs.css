@@ -27,30 +27,30 @@
   border-color: var(--red);
 }
 
-.ci-name {
+.college-index-name {
   font-weight: 700;
   line-height: 1.3;
 }
 
-.ci-count {
+.college-index-program-count {
   color: var(--red);
   font-size: 0.9375rem;
   font-weight: 600;
 }
 
-.college {
+.college-section {
   padding-block: 3.5rem;
   scroll-margin-top: var(--header-h);
 }
 
-.college-head {
+.college-heading {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.25rem 1rem;
 }
 
-.college-head .count {
+.college-heading .program-count {
   color: var(--red);
   font-weight: 600;
 }
@@ -62,7 +62,7 @@
   margin-top: 1.5rem;
 }
 
-.program {
+.program-card {
   display: grid;
   align-content: start;
   gap: 0.25rem;
@@ -72,13 +72,13 @@
   background: var(--white);
 }
 
-.program .deg {
+.program-card .program-degree-type {
   color: var(--ink-soft);
   font-size: 0.9375rem;
   line-height: 1.35;
 }
 
-.program .name {
+.program-card .program-name {
   font-family: var(--font-head);
   font-size: 1.1875rem;
   font-weight: 700;

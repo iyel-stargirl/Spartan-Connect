@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>About | Spartan Connect</title>
-    <meta name="description" content="The mission, vision, and core values of Batangas State University, and the upcoming BatStateU KIST Park." />
+    <meta name="description" content="Explore Batangas State University's mission, vision, and values, view the Alangilan Campus map, and learn about BatStateU KIST Park." />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239e1b32'/%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -36,15 +36,15 @@
     </header>
 
     <main id="main">
-      <section class="page-head page-head-photo">
-        <div class="wrap">
+      <section class="page-header page-header-photo">
+        <div class="content-container">
           <h1>About the university</h1>
-          <p class="lead">Where Batangas State University is headed, and what is being built on the Alangilan Campus.</p>
+          <p class="intro-text">Where Batangas State University is headed, and what is being built on the Alangilan Campus.</p>
         </div>
       </section>
 
-      <section class="section section-tint">
-        <div class="wrap about-grid">
+      <section class="content-section tinted-section">
+        <div class="content-container about-grid">
           <div>
             <h2>Mission</h2>
             <p class="mission-text">
@@ -56,14 +56,14 @@
               development.
             </p>
           </div>
-          <div class="stack">
+          <div class="vision-values-stack">
             <div>
               <h2>Vision</h2>
               <p>A premier national university that develops leaders in the global knowledge economy.</p>
             </div>
             <div>
               <h2>Core values</h2>
-              <ul class="values">
+              <ul class="core-values-list">
                 <li>Patriotism</li>
                 <li>Service</li>
                 <li>Integrity</li>
@@ -76,12 +76,83 @@
         </div>
       </section>
 
-      <section class="section" id="kist-park">
-        <div class="wrap">
+      <section class="campus-guide-section" aria-label="Campus overview map and guide">
+        <div class="content-container">
+          <div class="campus-guide-panel">
+            <figure class="campus-map-figure">
+              <div class="campus-map-toolbar">
+                <div class="campus-map-identity">
+                  <strong>BatStateU Alangilan Campus</strong>
+                  <span>Campus layout guide</span>
+                </div>
+              </div>
+              <div class="campus-map-window">
+                <img
+                  class="campus-map-image"
+                  src="img/campus-overview-map.png"
+                  alt="Campus layout showing KIST Park, campus buildings, roads, pathways, parking lots, and the main gate"
+                  width="1418"
+                  height="1674"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </figure>
+
+            <aside class="campus-guide-highlights" aria-labelledby="campus-highlights-title">
+              <h3 id="campus-highlights-title">Campus highlights</h3>
+              <p class="campus-highlights-intro">
+                This will serve as a visual guide to Batangas State University -
+                Alangilan Campus where it provides an overview that will help you
+                see the campus layout. This shows the locations, arrangements,
+                and what buildings are inside Alangilan Campus that can help you
+                identify and be familiarized with the university grounds.
+              </p>
+              <ul class="campus-highlight-list">
+                <li>
+                  <span class="campus-highlight-marker" aria-hidden="true">01</span>
+                  <div>
+                    <h4>Academic buildings</h4>
+                    <p>Einstein Building, College of Informatics and Computing Sciences, College of Engineering Technology, and Automotive.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="campus-highlight-marker" aria-hidden="true">02</span>
+                  <div>
+                    <h4>Student life</h4>
+                    <p>Student Lounge, Sparta Gymnasium, Chess Area, Steer Hub, and Leisure Area.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="campus-highlight-marker" aria-hidden="true">03</span>
+                  <div>
+                    <h4>Services &amp; innovation</h4>
+                    <p>Registrar Building, DNST Office, Food Innovation Building, and KIST Park.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="campus-highlight-marker" aria-hidden="true">04</span>
+                  <div>
+                    <h4>Getting around</h4>
+                    <p>Main Gate, vehicle entrance and exit, roads, pathways, and parking lots.</p>
+                  </div>
+                </li>
+              </ul>
+              <a class="button campus-guide-download" href="documents/campus-overview-map.pdf" download>
+                <span>Download printable map</span>
+                <span class="campus-guide-file-type">PDF</span>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="kist-park">
+        <div class="content-container">
           <div class="kist-grid">
             <div class="kist-body">
               <h2>BatStateU KIST Park</h2>
-              <p class="lead">
+              <p class="intro-text">
                 A multi-building special economic zone and technology park is
                 being developed within the Alangilan Campus.
               </p>
@@ -90,17 +161,17 @@
                 located in Batangas City, offering space for technology-based
                 industry locators and tailored innovation resources.
               </p>
-              <div class="btn-row">
-                <a class="btn" href="https://firstkistpark.com/" target="_blank" rel="noopener noreferrer">Visit the KIST Park website</a>
+              <div class="button-row">
+                <a class="button" href="https://firstkistpark.com/" target="_blank" rel="noopener noreferrer">Visit the KIST Park website</a>
               </div>
             </div>
-            <figure class="photo photo-kist">
+            <figure class="content-photo kist-park-photo">
               <img src="img/kist-park.jpg" alt="The red KIST Park sign beside a brick path, with the Ventures Hub building behind" width="1400" height="933" />
             </figure>
           </div>
 
-          <h3 class="subhead">What to expect</h3>
-          <dl class="def-rows">
+          <h3 class="expectations-heading">What to expect</h3>
+          <dl class="kist-expectations-list">
             <div>
               <dt>Smart Manufacturing Hub</dt>
               <dd>For advanced manufacturing and industrial transformation, a seven-story Smart Manufacturing Hub will house prototyping labs and high-tech workspaces.</dd>
@@ -117,16 +188,16 @@
         </div>
       </section>
 
-      <div class="wrap">
-        <nav class="pager" aria-label="Page navigation">
-          <a class="pager-link prev" href="index.html"><span class="pager-arrow" aria-hidden="true">←</span><span class="pager-text"><span class="pager-label">Previous</span><span class="pager-name">Home</span></span></a>
-          <a class="pager-link next" href="programs.html"><span class="pager-text"><span class="pager-label">Next</span><span class="pager-name">Programs</span></span><span class="pager-arrow" aria-hidden="true">→</span></a>
+      <div class="content-container">
+        <nav class="page-navigation" aria-label="Page navigation">
+          <a class="page-navigation-link previous-page" href="index.html"><span class="page-navigation-arrow" aria-hidden="true">←</span><span class="page-navigation-text"><span class="page-navigation-label">Previous</span><span class="page-navigation-name">Home</span></span></a>
+          <a class="page-navigation-link next-page" href="programs.html"><span class="page-navigation-text"><span class="page-navigation-label">Next</span><span class="page-navigation-name">Programs</span></span><span class="page-navigation-arrow" aria-hidden="true">→</span></a>
         </nav>
       </div>
     </main>
 
     <footer class="site-footer">
-      <div class="wrap">
+      <div class="content-container">
         <div class="footer-grid">
           <div>
             <strong>Spartan Connect</strong>
