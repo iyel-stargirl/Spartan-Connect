@@ -1,0 +1,135 @@
+/* About page ---------------------------------------------------------------- */
+.page-head-photo {
+  border-bottom: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(85, 16, 30, 0.93) 0%,
+      rgba(110, 18, 36, 0.84) 50%,
+      rgba(122, 18, 38, 0.4) 100%
+    ),
+    url("../img/campus-gate.jpg") center 40% / cover no-repeat;
+}
+
+.page-head-photo h1,
+.page-head-photo .lead {
+  color: var(--white);
+}
+
+.about-grid {
+  display: grid;
+  gap: 3rem;
+}
+
+.mission-text {
+  max-width: 38rem;
+  margin-top: 1.25rem;
+  font-size: 1.375rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.stack > * + * {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.stack p {
+  margin-top: 0.75rem;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 2rem;
+  margin-top: 0.75rem;
+  font-weight: 400;
+}
+
+.def-rows {
+  margin-top: 1.5rem;
+}
+
+.def-rows > div {
+  display: grid;
+  gap: 0.25rem 3rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.def-rows dt {
+  font-family: var(--font-head);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.def-rows dd {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.kist-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.kist-body h2 + p {
+  margin-top: 1rem;
+}
+
+.kist-body .btn-row {
+  margin-top: 1.75rem;
+}
+
+.photo-kist img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 1px solid rgba(33, 29, 30, 0.08);
+  box-shadow: 0 1rem 2rem rgba(33, 29, 30, 0.18);
+}
+
+.subhead {
+  margin-top: 3.5rem;
+  font-size: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 5rem;
+  }
+
+  .kist-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 3.5rem;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .page-head-photo {
+    background:
+      linear-gradient(rgba(85, 16, 30, 0.88), rgba(110, 18, 36, 0.8)),
+      url("../img/campus-gate.jpg") center / cover no-repeat;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .def-rows > div,
+  .mission-text,
+  .stack > * {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mission-text,
+  .stack > * {
+    animation: none;
+    transition: none;
+  }
+}

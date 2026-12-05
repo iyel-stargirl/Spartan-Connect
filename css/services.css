@@ -1,0 +1,55 @@
+/* Services page ------------------------------------------------------------- */
+.icon-rows {
+  border-bottom: 1px solid var(--line);
+}
+
+.icon-rows > li {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.5rem 1.25rem;
+  align-items: start;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.icon-rows img {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+.icon-rows h2 {
+  color: var(--red);
+  font-size: 1.25rem;
+}
+
+.icon-rows p {
+  margin-top: 0.25rem;
+  color: var(--ink-soft);
+}
+
+.note {
+  max-width: var(--measure);
+  margin-top: 2.5rem;
+}
+
+.note .btn-row {
+  margin-top: 1.25rem;
+}
+
+@supports (animation-timeline: view()) {
+  .icon-rows > li,
+  .note {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon-rows > li,
+  .note {
+    animation: none;
+    transition: none;
+  }
+}
