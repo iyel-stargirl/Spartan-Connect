@@ -149,7 +149,8 @@
 .campus-guide-highlights h3 {
   padding-bottom: 0.75rem;
   border-bottom: 1px solid var(--line);
-  font-size: 1.625rem;
+  font-size: clamp(1rem, 2.1vw, 1.5rem);
+  white-space: nowrap;
 }
 
 .campus-highlights-intro {
